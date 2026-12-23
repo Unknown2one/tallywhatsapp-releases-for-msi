@@ -44,7 +44,7 @@ Step-by-step: [Setup walkthrough](https://tallywhatsapp.in/blog/tallywhatsapp-co
 
 ## Trial and licensing
 
-- **14-day full-feature free trial.** No credit card required.
+- **7-day full-feature free trial.** No credit card required.
 - **Annual licences (Silver and Gold)** are available through [authorised TallyWhatsApp sellers](https://tallywhatsapp.in/partners). Compare editions on [Plans](https://tallywhatsapp.in/plans/).
 
 ## Links
